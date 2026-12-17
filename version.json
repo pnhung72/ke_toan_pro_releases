@@ -7,6 +7,7 @@
   "canh_bao_bat_buoc": false,
   "ghi_chu_phien_ban": [
     "📒 Sổ doanh thu S1a-HKD không còn cộng khoản \"Thu nợ\" của hóa đơn đã lập, tránh tính trùng doanh thu và khớp với số trên Thông báo doanh thu.",
-    "⏰ Cảnh báo hạn nộp tờ khai chỉ báo \"ĐÃ QUÁ HẠN\" từ ngày sau hạn cuối, không còn báo sớm một ngày."
+    "⏰ Cảnh báo hạn nộp tờ khai chỉ báo \"ĐÃ QUÁ HẠN\" từ ngày sau hạn cuối, không còn báo sớm một ngày.",
+    "🧾 Sổ doanh thu S1a-HKD không còn in khung cảnh báo trùng giao dịch và dùng đúng tiêu đề theo mẫu Thông tư 152/2025."
   ]
 }
